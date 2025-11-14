@@ -1,0 +1,778 @@
+/* 
+font-family: "Cinzel Decorative", serif;
+font-family: "Lora", serif;
+font-family: "Roboto", sans-serif;
+*/
+
+#universeBg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
+  background: transparent;
+}
+
+#universeBg canvas {
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen; 
+  opacity: 0.8; 
+  transition: opacity 0.5s ease;
+}
+
+/* Header CSS Start ----------------------------------------------- */
+.headerBG, .sticky-top {
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.2);
+  background: #0f1226;
+}
+
+.imgL {
+  width: 200px;
+  height: 50px;
+}
+@media (max-width: 576px) {
+  .imgL {
+    width: 150px;
+    height: 40px;
+  }
+}
+
+.navbar-brandLink,
+.navbar-brandLinkH1 {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  color: aqua;
+}
+
+.navbar-brandLink {
+  font-size: 25px;
+}
+
+.navbar-brandLinkH1 {
+  font-size: 40px;
+}
+@media (max-width: 768px) {
+  .navbar-brandLinkH1 {
+    font-size: 32px;
+  }
+}
+
+#navbarNav ul li a {
+  color: aqua;
+}
+
+#navbarNav ul li a:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+  transition: all linear 0.3s;
+}
+
+.btnClr {
+  width: 120px;
+  margin: 0 20px 0 0;
+  background: aqua;
+  border: 1px solid aqua;
+  color: black;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 576px) {
+  .btnClr {
+    margin: 0 auto;
+  }
+}
+
+.btnClr:hover {
+  background: black;
+  border: 1px solid aqua;
+  color: white;
+}
+/* Header CSS End ----------------------------------------------- */
+
+/* Banner CSS Start ----------------------------------------------- */
+#home {
+  padding: 100px 0 80px;
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+@media (max-width: 576px) {
+  #banner {
+    padding: 120px 0 60px;
+  }
+}
+
+.techBG {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  z-index: -2;
+}
+
+.techBG::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, #0a0e27, #151932, #0a0e27, #1a1a3e);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  opacity: 0.8;
+  z-index: -1;
+}
+
+.techBG::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(rgba(0, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: gridMove 10s linear infinite;
+  z-index: -1;
+}
+
+.bannerContent {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  text-align: center;
+}
+
+.bannerContent h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  margin-bottom: 20px;
+  font-family: "Cinzel Decorative", serif;
+}
+
+.bannerContent p {
+  font-size: 18px;
+  color: #b0b0b0;
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 30px;
+}
+@media (max-width: 992px) {
+  .bannerContent h1 {
+    font-size: 40px;
+  }
+  .bannerContent p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .bannerContent h1 {
+    font-size: 32px;
+  }
+  .typingText {
+    font-size: 18px;
+  }
+}
+
+.typingContainer {
+  height: 30px;
+  margin: 40px 0;
+}
+
+.typingText {
+  font-size: 22px;
+  font-weight: 500;
+  color: #00ffff;
+  font-family: "Cinzel Decorative", serif;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.7);
+}
+
+.cursor {
+  display: inline-block;
+  width: 3px;
+  height: 22px;
+  background-color: #00ffff;
+  animation: blink 1s infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.customBtn {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  background: transparent;
+  border: 2px solid #00ffff;
+  color: #00ffff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.customBtn:hover {
+  background-color: #00ffff;
+  color: #000;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+  transform: translateY(-3px);
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes gridMove {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(0, 50px);
+  }
+  100% {
+    transform: translate(50px, 50px);
+  }
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.fade-in-up-delay-1 {
+  animation-delay: 0.5s;
+}
+
+.fade-in-up-delay-2 {
+  animation-delay: 1s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .bannerContent h1 {
+    font-size: 40px;
+  }
+  .bannerContent p {
+    font-size: 16px;
+  }
+  .typingText {
+    font-size: 18px;
+  }
+}
+
+/* Banner CSS End ----------------------------------------------- */
+
+/* About CSS Start ----------------------------------------------- */
+#about {
+  background-color: #0f1226;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.headingText {
+  font-family: "Lora", serif;
+  font-size: 35px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #00ffff;
+  text-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+.paragraphText {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25px;
+  text-align: justify;
+  color: #fff;
+}
+
+.profileImg {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 2px solid #00ffff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+.profileImg:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+}
+
+@media (max-width: 576px) {
+  .profileImg {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+.progressGrid {
+  display: grid;
+  gap: 50px 40px;
+  justify-content: center;
+  align-items: start;
+  padding: 60px 20px;
+}
+
+@media (min-width: 1200px) {
+  .progressGrid {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 40px 30px;
+  }
+}
+
+@media (max-width: 1199.98px) and (min-width: 768px) {
+  .progressGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 100px 40px;
+    justify-content: center;
+    align-items: start;
+  }
+
+  .progressCircle {
+    width: 110px;
+    height: 110px;
+  }
+
+  .progressText {
+    font-size: 16px;
+  }
+
+  .skillLabel {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .progressGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 110px 40px; 
+    justify-items: center;
+  }
+
+  .progressItem:last-child {
+    grid-column: 1 / 3;
+    display: flex;
+    justify-content: center;
+  }
+
+  .progressCircle {
+    width: 90px;
+    height: 90px;
+  }
+
+  .progressText {
+    font-size: 1rem;
+  }
+
+  .skillLabel {
+    font-size: 0.8rem;
+    white-space: normal;
+    line-height: 1.3;
+    margin-top: 10px;
+  }
+}
+
+.progressItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.progressCircle {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.progressCircle svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.progressCircle circle {
+  fill: none;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.progressBg {
+  stroke: #1c1f3a;
+}
+
+.progressBar {
+  stroke: #00ffff;
+  stroke-dasharray: 314;
+  stroke-dashoffset: 314;
+  transition: stroke-dashoffset 1.5s ease-out;
+}
+
+.progressText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #00ffff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  font-family: "Lora", serif;
+  text-align: center;
+}
+
+.skillLabel {
+  margin-top: 12px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.counterSection {
+  margin-top: 60px;
+  padding: 80px 20px;
+  background-color: #0f1226;
+  text-align: center;
+  position: relative;
+}
+
+.counterContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.counterBox {
+  background: rgba(0, 255, 255, 0.05);
+  border: 2px solid rgba(0, 255, 255, 0.3);
+  border-radius: 15px;
+  padding: 40px 20px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.247);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.counterBox:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.4);
+}
+
+.counterNumber {
+  font-family: "Lora", serif;
+  font-size: 45px;
+  font-weight: 600;
+  color: #00ffff;
+  margin-bottom: 10px;
+
+}
+
+.counterBox p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .counterNumber {
+    font-size: 2.5rem;
+  }
+  .counterBox {
+    padding: 30px 15px;
+  }
+}
+/* About CSS End ----------------------------------------------- */
+
+/* Service CSS Start ----------------------------------------------- */
+#services {
+  background-color: #0f1226;
+  padding: 80px 0;
+  color: #ffffff;
+}
+
+.serviceBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #1a1d3a;
+  border: 1px solid #00ffff33;
+  border-radius: 12px;
+  padding: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.serviceBox:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+.serviceIcon {
+  font-size: 35px;
+  color: #00ffff;
+  margin-bottom: 20px;
+}
+
+.serviceTitle {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #00ffff;
+  font-family: "Lora", serif;
+}
+
+.serviceDesc {
+  color: #cccccc;
+  font-size: 18px;
+  text-align: justify;
+  font-family: "Roboto", sans-serif;
+}
+/* Service CSS End ----------------------------------------------- */
+
+/* Projects CSS Start ----------------------------------------------- */
+#projects {
+  background-color: #0f1226;
+  padding: 80px 0;
+  color: #ffffff;
+}
+
+.projectCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  height: 200px;
+}
+@media (max-width: 576px) {
+  .projectCard {
+    height: 160px;
+  }
+}
+
+.projectCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.projectCard:hover img {
+  transform: scale(1.2);
+}
+
+.projectInfo {
+  background: #1a1d3a;
+  padding: 15px;
+  text-align: center;
+  border-radius: 0 0 12px 12px;
+}
+
+.projectInfo h6 {
+  font-weight: 600;
+  font-family: "Lora", serif;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.projectInfo p {
+  font-family: "Roboto", sans-serif;
+  color: #a9a9a9;
+  margin-bottom: 10px;
+}
+
+.projectInfo:hover h6 {
+  color: #00ffff;
+}
+
+.projectInfo a {
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.projectInfo:hover a {
+  color: #00ffff;
+}
+
+#loadMoreContainer button {
+  padding: 10px 24px;
+  font-size: 16px;
+  margin: 5px;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+#loadMoreBtn {
+  background: #00ffff;
+  color: #0f1226;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  border: 1px solid #00ffff;
+}
+
+#lessMoreBtn {
+  background: #00ffff;
+  color: #0f1226;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  border: 1px solid #00ffff;
+}
+
+#loadMoreBtn:hover {
+  background: #0f1226;
+  color: #00ffff;
+}
+
+#lessMoreBtn:hover {
+  background: #0f1226;
+  color: #00ffff;
+}
+
+@media (max-width: 576px) {
+  .loadMoreBtn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+/* Projects CSS End ----------------------------------------------- */
+
+/* Contact CSS Start ----------------------------------------------- */
+#contact {
+  background-color: #0f1226;
+  padding: 80px 0;
+  color: #ffffff;
+}
+
+.socialIcons {
+  margin: 40px 0;
+}
+
+.socialIcons a {
+  font-size: 25px;
+  margin: 0 15px;
+  padding: 10px;
+  border: 1px solid #00ffff;
+  border-radius: 50%;
+  color: #00ffff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  background: #00ffff;
+  color: #0f1226;
+  border: 1px solid #0f1226;
+  box-shadow: 0 0 15px #00ffff;
+  transition: all linear 0.3s ease;
+}
+
+.form-control,
+.form-control:focus {
+  background-color: #1a1d3a;
+  border: 1px solid #00ffff;
+  color: #ffffff;
+}
+.form-control::placeholder {
+  color: #bebebe;
+  font-family: "Lora", serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+#thankYouMessage {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Contact CSS End ----------------------------------------------- */
+
+/* Footer CSS Start ----------------------------------------------- */
+.bord {
+  border-top: 2px solid aqua;
+}
+
+.borderP1 {
+  border-right: 2px solid aqua;
+}
+
+.borderP2 {
+  border-left: 2px solid aqua;
+}
+
+#ft {
+  background-color: #0f1226;
+  padding: 30px 0;
+  color: #ffffff;
+}
+
+.spanC {
+  color: #00ffff;
+}
+
+@media (max-width: 768px) {
+  .borderP1,
+  .borderP2 {
+    border: none !important;
+    padding: 10px 0;
+  }
+  .bord {
+    border-top: 1px solid aqua !important;
+  }
+}
+/* Footer CSS End ----------------------------------------------- */
